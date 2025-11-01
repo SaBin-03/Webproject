@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+
+
+.herotext{
+  font-size: 50px;
+  font-family: "Lacquer", system-ui;
+}
+
+#right::-webkit-scrollbar{
+  display: none;
+}
+#electronic::-webkit-scrollbar{
+  display: none;
+}
+#group{
+  animation: move 8s linear infinite ;
+  transition: all 10s ease-in-out;
+}
+
+@keyframes move { 
+  from{
+    translate: 0;
+  }
+  to{
+    translate: -700%;
+  }
+  
+}
+

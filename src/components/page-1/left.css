@@ -1,0 +1,32 @@
+@import url("https://fonts.googleapis.com/css2?family=Lacquer&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Lacquer&family=Merienda:wght@300..900&family=Rancho&display=swap");
+
+#pageContent1{
+  background: radial-gradient(circle at top left, #14d8d5 0%, #0b2b2c 40%, #161616 100%);
+}
+.herotext {
+  font-size: 80px;
+  font-family: "Lacquer", system-ui;
+  color: rgb(244, 226, 192);
+}
+.para {
+  font-size: 25px;
+  font-family: "Rancho", cursive;
+  color: rgb(217, 214, 214);
+  margin-left: 15px;
+}
+.animation{
+  transform: translateY(25px);
+  opacity: 0;
+  animation: repe 0.5s ease-in forwards;
+}
+
+@keyframes repe {
+  from {
+    transform: translateY(25px);
+  }
+  to {
+    transform: translateY(0px);
+    opacity: 1;
+  }
+}
